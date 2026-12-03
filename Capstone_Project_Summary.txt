@@ -1,0 +1,38 @@
+
+CAPSTONE PROJECT SUMMARY
+
+Dataset: IBM Telco Customer Churn
+Total customers: 7043
+Historical churn rate: 26.54%
+
+MODEL PERFORMANCE
+Baseline accuracy: 0.7346
+Accuracy: 0.8055
+Precision: 0.6572
+Recall: 0.5588
+F1 score: 0.6040
+ROC-AUC: 0.8419
+
+Numerical validation: 18/18 passed
+
+EXISTING SUPPORTING DASHBOARD
+https://pgda0326-data-analytics-portfolio-aubjthc5z2chekljmbnw6m.streamlit.app/
+
+REUSED COMPONENTS
+IBM Telco dataset and existing descriptive dashboard.
+
+NEW COMPONENTS
+SQLite database, SQL queries, predictive model,
+held-out evaluation, customer risk segmentation,
+retention prioritisation and integrated Excel reporting.
+
+LIMITATIONS
+Historical test-set scores are not live predictions.
+Risk thresholds are illustrative and require business testing.
+Model performance does not establish causal relationships.
+Financial scenarios are hypothetical, not guaranteed savings.
+The existing Streamlit dashboard remains descriptive.
+
+AI DISCLOSURE
+AI assistance supported code development and documentation.
+Actual execution results must be reviewed before submission.

@@ -1,0 +1,19 @@
+ValidationCheck,Result
+Expected customer count,PASS
+Expected churn count,PASS
+Expected retained count,PASS
+Customer reconciliation,PASS
+Expected churn rate,PASS
+Monthly charge reconciliation,PASS
+Unique customer IDs,PASS
+Contract reconciliation,PASS
+Internet reconciliation,PASS
+Payment reconciliation,PASS
+Tenure reconciliation,PASS
+Train-test reconciliation,PASS
+No train-test overlap,PASS
+Confusion matrix reconciliation,PASS
+Probability range,PASS
+Risk classification reconciliation,PASS
+Prediction count,PASS
+Target excluded from model,PASS
