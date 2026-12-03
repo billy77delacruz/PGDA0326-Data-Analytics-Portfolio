@@ -99,12 +99,18 @@ Local browser testing: Completed.
 Numerical validation: Passed.
 
 Interactive filter testing: Passed.
-
-Public web deployment: Pending.
+Public web deployment: Completed successfully.
 
 ## Conclusion
 This project demonstrates interactive web application development, customer churn analysis, data quality assessment, numerical reconciliation and business intelligence reporting.
 
 Development was supported by AI-assisted coding and verified through local browser testing and numerical reconciliation.
 
-Developed: December 2026.
+Public web deployment: Completed successfully.
+
+Public access verification: PASSED (Chrome Incognito mode, no login required).
+
+Live Dashboard:
+https://pgda0326-data-analytics-portfolio-aubjthc5z2chekljmbnw6m.streamlit.app/
+
+Project Status: Completed.
