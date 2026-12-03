@@ -88,8 +88,14 @@ Dashboard development: Completed.
 Local browser testing: Completed.
 
 Numerical reconciliation: Passed.
+Public web deployment: Completed successfully.
 
-Public web deployment: Pending.
+Public access verification: PASSED (Chrome Incognito mode, no login required).
+
+Live Dashboard:
+https://pgda0326-data-analytics-portfolio-342v8sbqemoo7qh5acbkuw.streamlit.app/
+
+Project Status: Completed.
 
 ## Conclusion
 This project demonstrates interactive web application development, retail data analysis, data quality assessment, numerical reconciliation and business intelligence reporting.
